@@ -1,0 +1,5 @@
+product_name,sku,image_filename,image_url
+"Premium Cotton T-Shirt","TSH001-M-BLK","premium-cotton-tshirt.jpg","https://efchjrdnbtlrmxcnidpf.supabase.co/storage/v1/object/public/product-images/products/premium-cotton-tshirt.jpg"
+"Classic Round Neck T-Shirt","TSH002-M-BLU","classic-round-neck-tshirt.jpg","https://efchjrdnbtlrmxcnidpf.supabase.co/storage/v1/object/public/product-images/products/classic-round-neck-tshirt.jpg"
+"Premium Basmati Rice","RICE001-1KG","premium-basmati-rice.jpg","https://efchjrdnbtlrmxcnidpf.supabase.co/storage/v1/object/public/product-images/products/premium-basmati-rice.jpg"
+"Whole Wheat Flour","FLOUR001-1KG","whole-wheat-flour.jpg","https://efchjrdnbtlrmxcnidpf.supabase.co/storage/v1/object/public/product-images/products/whole-wheat-flour.jpg"
